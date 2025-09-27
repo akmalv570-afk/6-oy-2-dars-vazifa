@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="{% static 'blog/style.css' %}" >
+</head>
+<body>
+
+<table>
+<h1>Barcha maqolalar</h1>
+  {% for post in blog_posts %}
+    <li>
+      <h2>{{ post.title }}</h2>
+      <p><i>{{ post.date }}</i></p>
+      <p>{{ post.content }}</p>
+    </li>
+  {% endfor %}
+</ul>
+</table>
+</body>
+</html>
